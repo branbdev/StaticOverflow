@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="StaticOverflow.AppHost/StaticOverflow.AppHost.csproj" />
+  <Project Path="StaticOverflow.ServiceDefaults/StaticOverflow.ServiceDefaults.csproj" />
+</Solution>
